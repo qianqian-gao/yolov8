@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['bicycle', 'motorcycle', 'person']
+
+roboflow:
+  workspace: project-dyieb
+  project: -xdp8k
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/project-dyieb/-xdp8k/dataset/4
